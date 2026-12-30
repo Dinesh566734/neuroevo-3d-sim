@@ -1,0 +1,42 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+bin/
+
+# CMake & Make generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+CPackConfig.cmake
+CPackSourceConfig.cmake
+_deps/
+
+# Compiled binaries & libraries
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+
+# Temporary test weights (keep pre-trained weights/best_brain.nn & weights/human_best.nn tracked)
+weights/test_*.nn
+
+# IDEs & Editors
+.vscode/
+.vs/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
